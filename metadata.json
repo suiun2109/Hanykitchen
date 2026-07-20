@@ -1,0 +1,8 @@
+{
+  "name": "Hani's Kitchen",
+  "description": "Premium frozen and ready-to-eat Kyrgyz and European cuisine. Wholesale and retail ordering with designer touches, live chat support, and integrated location mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

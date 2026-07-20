@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette matching 'salatovyi' (chic lettuce/mint green) */
+  --color-brand-light: #f4fbf7;
+  --color-brand-mint: #e2f4e9;
+  --color-brand-medium: #8ecfa5;
+  --color-brand-dark: #123e27;
+  --color-brand-accent: #bda06d; /* classy designer gold */
+}
+
+/* Customized scrollbar for elegant modern feeling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Simple fade-in animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Animated Steam Keyframes */
+@keyframes steamRising {
+  0% {
+    transform: translateY(0) scale(0.9) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-30px) scale(1.2) rotate(8deg);
+    opacity: 0.3;
+  }
+  80% {
+    opacity: 0.15;
+  }
+  100% {
+    transform: translateY(-70px) scale(1.4) rotate(-8deg);
+    opacity: 0;
+  }
+}
+
+.steam-particle-1 {
+  animation: steamRising 3.5s ease-in-out infinite;
+  filter: blur(2px);
+}
+
+.steam-particle-2 {
+  animation: steamRising 4.2s ease-in-out infinite;
+  animation-delay: 1.2s;
+  filter: blur(3px);
+}
+
+.steam-particle-3 {
+  animation: steamRising 2.8s ease-in-out infinite;
+  animation-delay: 2s;
+  filter: blur(2.5px);
+}
+
